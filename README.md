@@ -2,6 +2,12 @@
 
 Homebrew tap of [HeedGuard](https://github.com/heedguard), a read-only security watch for developer Macs.
 
-There is no public release yet. The cask of the command-line beta (0.1.0-beta.1) has been withdrawn, and the one of the app will be here with its first release.
+HeedGuard is in beta. To install the app, with its `heedguard` command:
+
+```bash
+brew install --cask heedguard/tap/heedguard
+```
+
+`releases.json` lists the latest release and the withdrawn ones. HeedGuard downloads it to tell you about a new version, and never sends the one you have.
 
 This repository and the HeedGuard releases it points to are the only legitimate sources of the Homebrew cask. Casks are written from the template in the main repository and change only through reviewed pull requests.
