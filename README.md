@@ -2,7 +2,7 @@
 
 Homebrew tap of [HeedGuard](https://github.com/heedguard), a read-only security watch for developer Macs.
 
-HeedGuard is in beta. To install the app, with its `heedguard` command:
+HeedGuard is in beta. You need [Homebrew](https://brew.sh). If you do not have it, install it first. Then, to install the app, with its `heedguard` command:
 
 ```bash
 brew install --cask heedguard/tap/heedguard
